@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "properties": {
+    "preguntas": { "type": "array", "items": { "type": "string" } },
+    "archivos_afectados": { "type": "array", "items": { "type": "string" } },
+    "riesgo": { "type": "string", "enum": ["bajo", "medio", "alto"] }
+  },
+  "required": ["preguntas", "archivos_afectados", "riesgo"]
+}
